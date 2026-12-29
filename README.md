@@ -16,3 +16,11 @@ PhotoTidy 团队维护的本地相册整理技能：按拍摄日期盘点、去�
 [Skill 仓库](https://github.com/chymbyted/skill-r0004-p33)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p33/releases/latest/download/skill.zip)
+
+## frontend-design
+
+Visual design guidance for building distinctive, intentional web pages and UI: palette, typography, layout, and page-level polish.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p48)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p48/releases/latest/download/skill.zip)
