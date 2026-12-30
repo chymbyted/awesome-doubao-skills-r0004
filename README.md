@@ -18,8 +18,8 @@ theme-factory：给 HTML 页面与幻灯片套用配色和字体主题，内置 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p104/releases/latest/download/skill.zip)
 ## frontend-design
 
-Frontend design guidance skill for building distinctive, intentional HTML pages and delivery pages.
+Frontend design guidance for building distinctive, production-grade web pages and delivery pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p90)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p114)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p90/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p114/releases/latest/download/skill.zip)
