@@ -18,8 +18,8 @@ PhotoTidy 团队维护的本地相册整理技能：按拍摄日期盘点、去�
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p77/releases/latest/download/skill.zip)
 ## frontend-design
 
-Frontend design skill: build distinctive, production-grade HTML pages for a given brief.
+Frontend design guidance skill for building distinctive, intentional HTML pages and delivery pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p63)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p90)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p63/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p90/releases/latest/download/skill.zip)
