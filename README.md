@@ -19,8 +19,8 @@ PhotoTidy 团队维护的本地相册整理技能：按拍摄日期盘点、去�
 
 ## frontend-design
 
-Visual design guidance for building distinctive, intentional web pages and UI: palette, typography, layout, and page-level polish.
+Frontend design skill: build distinctive, production-grade HTML pages for a given brief.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p48)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p63)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p48/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p63/releases/latest/download/skill.zip)
