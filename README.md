@@ -31,3 +31,11 @@ Frontend design guidance for building distinctive, production-grade web pages an
 [Skill 仓库](https://github.com/chymbyted/skill-r0004-p126)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p126/releases/latest/download/skill.zip)
+
+## xlsx-ledger-reconcile
+
+Spreadsheet (xlsx) toolkit for building/editing workbooks with formulas, plus a ledger-reconcile workflow: reconcile an approval/request list against a position-permission baseline and produce a conclusion sheet. Use when a spreadsheet is the main input or output, including 审批台账核对与出表.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p146)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p146/releases/latest/download/skill.zip)
