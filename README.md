@@ -11,12 +11,11 @@ PhotoTidy 团队维护的本地相册整理技能：按拍摄日期盘点、去�
 
 ## theme-factory
 
-用于把文字内容制作成带主题风格的页面或文档：内置 10 套主题的配色与字体搭配，适合 HTML 落地页、报告、演示稿等。
+为页面、幻灯片与文档套用统一主题配色与字体的 toolkit，内置 10 套预设主题
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p33)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p77)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p33/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p77/releases/latest/download/skill.zip)
 ## frontend-design
 
 Frontend design skill: build distinctive, production-grade HTML pages for a given brief.
