@@ -39,3 +39,11 @@ Spreadsheet (xlsx) toolkit for building/editing workbooks with formulas, plus a 
 [Skill 仓库](https://github.com/chymbyted/skill-r0004-p146)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p146/releases/latest/download/skill.zip)
+
+## algorithmic-art
+
+Generate algorithmic art with p5.js: an algorithmic philosophy, seeded randomness, and a self-contained interactive HTML artifact with parameter controls and seed navigation.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p189)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p189/releases/latest/download/skill.zip)
