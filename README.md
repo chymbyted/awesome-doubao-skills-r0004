@@ -11,11 +11,11 @@ PhotoTidy 团队维护的本地相册整理技能：按拍摄日期盘点、去�
 
 ## theme-factory
 
-Apply a cohesive color palette and font pairing to HTML pages, slides and documents. Includes 10 ready-made themes with hex colors and font stacks.
+Theme Factory：给 HTML 页面、文档、幻灯片等成品套用预设主题配色与字体的一组工具，含 10 套主题与主题预览说明。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p174)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p204)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p174/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p204/releases/latest/download/skill.zip)
 ## frontend-design
 
 Frontend design guidance for building distinctive, production-grade web pages and delivery pages.
