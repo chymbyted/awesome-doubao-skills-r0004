@@ -20,10 +20,9 @@ Theme Factory：给 HTML 页面、文档、幻灯片等成品套用预设主题�
 
 Frontend design guidance for building distinctive, production-grade web pages and delivery pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0004-p114)
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p247)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0004-p114/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p247/releases/latest/download/skill.zip)
 ## supplier-review-kit
 
 供应商准入评审与申报材料核对工具包：按使用单位自己的评审办法逐家核对申报材料、整理材料对照清单，并在评审人确认后回填评审台账。
