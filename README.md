@@ -62,3 +62,11 @@ Excel 交付汇总表技能：把项目的配置与样本数据整理成带公�
 [Skill 仓库](https://github.com/chymbyted/skill-r0004-p319)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p319/releases/latest/download/skill.zip)
+
+## xlsx-quota-ledger
+
+Excel workbook toolkit: fill formulas, recalculate with LibreOffice and save roll-up workbooks.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p326)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p326/releases/latest/download/skill.zip)
