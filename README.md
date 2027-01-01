@@ -54,3 +54,11 @@ Generate algorithmic art with p5.js: an algorithmic philosophy, seeded randomnes
 [Skill 仓库](https://github.com/chymbyted/skill-r0004-p277)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0004-p277/releases/latest/download/skill.zip)
+
+## xlsx-delivery-summary
+
+Excel 交付汇总表技能：把项目的配置与样本数据整理成带公式统计的 xlsx 汇总表，并提供离线公式与错误核查步骤
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0004-p319)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0004-p319/releases/latest/download/skill.zip)
